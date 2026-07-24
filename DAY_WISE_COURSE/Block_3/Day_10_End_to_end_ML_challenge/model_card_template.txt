@@ -1,0 +1,16 @@
+GENAI VIDYA INTERMEDIATE — MODEL CARD TEMPLATE
+
+1. Intended prediction:
+2. Intended human decision or support:
+3. Data source and population represented:
+4. Features and target:
+5. Baseline:
+6. Candidate models:
+7. Selection metric and why:
+8. Validation evidence:
+9. Held-out test evidence:
+10. Known limitations and likely failure cases:
+11. Fairness and privacy checks:
+12. Human oversight and non-permitted uses:
+13. Monitoring trigger:
+14. Next experiment:

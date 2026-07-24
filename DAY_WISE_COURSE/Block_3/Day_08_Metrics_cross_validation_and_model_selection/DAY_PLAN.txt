@@ -1,0 +1,21 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 3, DAY 08
+TOPIC: Metrics, cross-validation and model selection
+DURATION: 60 minutes
+
+0–5 min    Hook: Which metric should dominate, and what cost assumption supports that choice?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: Model selection needs metrics aligned to the problem and repeated validation rather than one fortunate split.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: Which metric should dominate, and what cost assumption supports that choice?
+
+FILES FOR THIS DAY
+- model_selection.py
+- requirements.txt
+- ENVIRONMENT_SETUP.txt
+- PROGRAM_GUIDE.txt
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

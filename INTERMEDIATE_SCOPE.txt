@@ -1,0 +1,13 @@
+GENAI VIDYA INTERMEDIATE — SCOPE
+
+45 classes × 60 minutes
+- Block 1: Applied mathematics, probability and data reasoning — 10
+- Block 2: Intermediate Python and data workflows — 10
+- Block 3: Practical machine learning and evaluation — 10
+- Block 4: Generative AI applications, RAG and agents — 10
+- Block 5: Intermediate Innovation Studio — 5
+
+This level develops reproducible analysis, maintainable Python, practical
+scikit-learn workflows, local RAG/tool/agent simulations, systematic evaluation
+and a documented intermediate project. It intentionally uses offline examples;
+no paid API key or external AI service is required.

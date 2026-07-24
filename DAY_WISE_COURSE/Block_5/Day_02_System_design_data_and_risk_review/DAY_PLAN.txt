@@ -1,0 +1,18 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 5, DAY 02
+TOPIC: System design, data and risk review
+DURATION: 60 minutes
+
+0–5 min    Hook: Which risk must be addressed before any live demonstration?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: The project plan must specify data flow, model or rules, interfaces, tests, privacy and human responsibility.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: Which risk must be addressed before any live demonstration?
+
+FILES FOR THIS DAY
+- No separate Python file; use the slide activity.
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

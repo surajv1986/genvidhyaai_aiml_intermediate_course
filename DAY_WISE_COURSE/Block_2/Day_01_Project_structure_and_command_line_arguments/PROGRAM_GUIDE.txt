@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 2, DAY 01 — PROGRAM GUIDE
+TOPIC: Project structure and command-line arguments
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- This day's program uses only the Python standard library.
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: project_cli.py
+RUN: python project_cli.py
+Purpose: Run a portable script with explicit command-line inputs
+Explain: argparse, pathlib, main function, output directory
+Modification task: Change the learner name and output directory from the terminal.
+Watch for: Paths should be created relative to explicit inputs, not one computer.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

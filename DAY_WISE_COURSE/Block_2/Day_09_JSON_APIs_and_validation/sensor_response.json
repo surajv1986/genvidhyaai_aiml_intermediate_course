@@ -1,0 +1,10 @@
+{
+  "status": "ok",
+  "readings": [
+    {"sensor_id": "temp-1", "timestamp": "2026-08-01T09:00:00", "value": 26.4},
+    {"sensor_id": "temp-1", "timestamp": "2026-08-01T10:00:00", "value": 27.1},
+    {"sensor_id": "temp-2", "timestamp": "2026-08-01T10:00:00", "value": "warm"},
+    {"sensor_id": "", "timestamp": "2026-08-01T11:00:00", "value": 29.0},
+    {"sensor_id": "temp-3", "value": 25.7}
+  ]
+}

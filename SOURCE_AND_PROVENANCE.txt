@@ -1,0 +1,12 @@
+GENAI VIDYA INTERMEDIATE — SOURCE AND PROVENANCE NOTE
+
+The curriculum text, worked examples, synthetic datasets and offline programs
+in this package were prepared specifically for GenAI Vidya.
+
+No externally sourced images, datasets, quotations or paid API services are
+used. The Python examples rely on standard open-source packages listed in each
+applicable day's requirements.txt.
+
+All datasets are small synthetic teaching datasets. They must not be presented
+as evidence about real learners, institutions, medical outcomes or deployed
+systems.

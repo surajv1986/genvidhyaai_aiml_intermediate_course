@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 4, DAY 08 — PROGRAM GUIDE
+TOPIC: Agentic workflows, state and approval
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- This day's program uses only the Python standard library.
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: agent_state_machine.py
+RUN: python agent_state_machine.py
+Purpose: Model an agent loop with state and a stopping condition
+Explain: state, step, observation, approval, maximum iterations
+Modification task: Change the coverage rule and inspect the state history.
+Watch for: An agent must not expand its own authority.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

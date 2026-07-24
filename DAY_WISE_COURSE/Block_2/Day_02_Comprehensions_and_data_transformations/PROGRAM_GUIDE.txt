@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 2, DAY 02 — PROGRAM GUIDE
+TOPIC: Comprehensions and data transformations
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- This day's program uses only the Python standard library.
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: comprehensions_transform.py
+RUN: python comprehensions_transform.py
+Purpose: Transform and filter values with readable comprehensions
+Explain: list comprehension, dictionary comprehension, condition
+Modification task: Rewrite one comprehension as a loop and compare clarity.
+Watch for: Avoid nested comprehensions when the logic becomes difficult to explain.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 3, DAY 03 — PROGRAM GUIDE
+TOPIC: Linear regression
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- Create/activate a virtual environment and run: python -m pip install -r requirements.txt
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: linear_regression.py
+RUN: python linear_regression.py
+Purpose: Fit linear regression and inspect residuals
+Explain: coefficient, intercept, prediction, residual, R-squared
+Modification task: Add an extreme example and compare coefficient and residuals.
+Watch for: A coefficient expresses model association, not automatic causation.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

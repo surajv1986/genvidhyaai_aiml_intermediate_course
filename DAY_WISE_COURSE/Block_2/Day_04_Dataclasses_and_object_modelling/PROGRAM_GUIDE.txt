@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 2, DAY 04 — PROGRAM GUIDE
+TOPIC: Dataclasses and object modelling
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- This day's program uses only the Python standard library.
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: dataclass_model.py
+RUN: python dataclass_model.py
+Purpose: Model structured readings with a dataclass
+Explain: dataclass, fields, post-initialisation validation, method
+Modification task: Add a unit field and protect the allowed units.
+Watch for: Validation should preserve meaningful object invariants.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

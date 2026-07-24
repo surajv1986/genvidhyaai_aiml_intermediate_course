@@ -1,0 +1,32 @@
+GENAI VIDYA INTERMEDIATE — DAY-LOCAL PYTHON ENVIRONMENT
+
+Use these commands from the current teaching-day folder.
+
+WINDOWS POWERSHELL
+1. py -m venv .venv
+2. .venv\Scripts\Activate.ps1
+3. python -m pip install --upgrade pip
+4. python -m pip install -r requirements.txt
+5. python <program_name.py>
+6. deactivate
+
+MACOS / LINUX
+1. python3 -m venv .venv
+2. source .venv/bin/activate
+3. python -m pip install --upgrade pip
+4. python -m pip install -r requirements.txt
+5. python <program_name.py>
+6. deactivate
+
+VERIFY
+- Windows: Get-Command python
+- macOS/Linux: which python
+The reported path should point inside this day folder's .venv directory.
+
+TROUBLESHOOTING
+- If Ubuntu/Debian cannot create a venv, ask the system administrator to
+  install the matching python3-venv package, then recreate .venv.
+- If an import fails, confirm that .venv is active before installing again.
+- Do not copy or submit .venv; recreate it from requirements.txt.
+- Keep requirements.txt beside the program because the package versions form
+  part of the reproducible class setup.

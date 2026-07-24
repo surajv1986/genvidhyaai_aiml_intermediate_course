@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 4, DAY 05 — PROGRAM GUIDE
+TOPIC: Build a local RAG pipeline
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- Create/activate a virtual environment and run: python -m pip install -r requirements.txt
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: local_rag_simulator.py
+RUN: python local_rag_simulator.py
+Purpose: Simulate retrieval, grounding, citation and refusal
+Explain: retrieve, context, source identifier, evidence threshold, refusal
+Modification task: Test one supported and one unsupported question.
+Watch for: This offline simulator does not call a generative model.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

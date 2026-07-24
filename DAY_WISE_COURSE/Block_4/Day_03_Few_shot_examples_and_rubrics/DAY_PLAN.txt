@@ -1,0 +1,19 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 4, DAY 03
+TOPIC: Few-shot examples and rubrics
+DURATION: 60 minutes
+
+0–5 min    Hook: Which example teaches the most important boundary?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: Well-chosen examples and an explicit rubric communicate boundaries more reliably than vague instructions alone.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: Which example teaches the most important boundary?
+
+FILES FOR THIS DAY
+- few_shot_rubric.py
+- PROGRAM_GUIDE.txt
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

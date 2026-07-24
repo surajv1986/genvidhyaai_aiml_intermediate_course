@@ -1,0 +1,61 @@
+GENAI VIDYA INTERMEDIATE — DAY-WISE COURSE INDEX
+
+Allocation: Blocks 1–4 = 10 classes each; Block 5 = 5 classes.
+Every class is designed for 60 minutes.
+Programs, data files, requirements and instructor guides are stored only
+inside the corresponding teaching-day folder.
+
+BLOCK 1: Applied Mathematics, Probability & Data Reasoning (10 days)
+  Day 01: Measurement scales and useful features
+  Day 02: Sampling, data quality and bias
+  Day 03: Distributions and histograms [program]
+  Day 04: Variance, standard deviation and z-scores [program]
+  Day 05: Probability rules and simulation [program]
+  Day 06: Bayes reasoning from evidence [program]
+  Day 07: Covariance, correlation and confounders [program]
+  Day 08: Dot product and cosine similarity [program]
+  Day 09: Matrices and data transformations [program]
+  Day 10: Data reasoning design challenge
+
+BLOCK 2: Intermediate Python & Data Workflows (10 days)
+  Day 01: Project structure and command-line arguments [program]
+  Day 02: Comprehensions and data transformations [program]
+  Day 03: Functions, type hints and documentation [program]
+  Day 04: Dataclasses and object modelling [program]
+  Day 05: Exceptions, logging and automated tests [program]
+  Day 06: NumPy arrays and vectorisation [program]
+  Day 07: Pandas DataFrames and cleaning [program]
+  Day 08: Exploratory visualisation [program]
+  Day 09: JSON, APIs and validation [program]
+  Day 10: Reproducible data pipeline challenge [program]
+
+BLOCK 3: Practical Machine Learning & Evaluation (10 days)
+  Day 01: End-to-end ML workflow [program]
+  Day 02: Preprocessing and leakage prevention [program]
+  Day 03: Linear regression [program]
+  Day 04: Logistic regression [program]
+  Day 05: K-nearest neighbours [program]
+  Day 06: Decision trees [program]
+  Day 07: K-means clustering [program]
+  Day 08: Metrics, cross-validation and model selection [program]
+  Day 09: Interpretability, fairness and drift [program]
+  Day 10: End-to-end ML challenge [program]
+
+BLOCK 4: Generative AI Applications, RAG & Agents (10 days)
+  Day 01: Tokens, embeddings and transformer intuition [program]
+  Day 02: Prompt patterns and structured outputs [program]
+  Day 03: Few-shot examples and rubrics [program]
+  Day 04: Embedding retrieval and ranking [program]
+  Day 05: Build a local RAG pipeline [program]
+  Day 06: Prompt injection, privacy and guardrails [program]
+  Day 07: Tool use and function calling [program]
+  Day 08: Agentic workflows, state and approval [program]
+  Day 09: GenAI evaluation and observability [program]
+  Day 10: GenAI application design challenge [program]
+
+BLOCK 5: Intermediate Innovation Studio (5 days)
+  Day 01: Problem discovery and evidence
+  Day 02: System design, data and risk review
+  Day 03: Build a reproducible baseline [program]
+  Day 04: Evaluate, improve and rehearse [program]
+  Day 05: Intermediate Innovation Showcase

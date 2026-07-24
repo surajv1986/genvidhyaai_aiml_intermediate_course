@@ -1,0 +1,54 @@
+BLOCK 1: Applied Mathematics, Probability & Data Reasoning
+  Class 1: Measurement scales and useful features
+  Class 2: Sampling, data quality and bias
+  Class 3: Distributions and histograms
+  Class 4: Variance, standard deviation and z-scores
+  Class 5: Probability rules and simulation
+  Class 6: Bayes reasoning from evidence
+  Class 7: Covariance, correlation and confounders
+  Class 8: Dot product and cosine similarity
+  Class 9: Matrices and data transformations
+  Class 10: Data reasoning design challenge
+
+BLOCK 2: Intermediate Python & Data Workflows
+  Class 1: Project structure and command-line arguments
+  Class 2: Comprehensions and data transformations
+  Class 3: Functions, type hints and documentation
+  Class 4: Dataclasses and object modelling
+  Class 5: Exceptions, logging and automated tests
+  Class 6: NumPy arrays and vectorisation
+  Class 7: Pandas DataFrames and cleaning
+  Class 8: Exploratory visualisation
+  Class 9: JSON, APIs and validation
+  Class 10: Reproducible data pipeline challenge
+
+BLOCK 3: Practical Machine Learning & Evaluation
+  Class 1: End-to-end ML workflow
+  Class 2: Preprocessing and leakage prevention
+  Class 3: Linear regression
+  Class 4: Logistic regression
+  Class 5: K-nearest neighbours
+  Class 6: Decision trees
+  Class 7: K-means clustering
+  Class 8: Metrics, cross-validation and model selection
+  Class 9: Interpretability, fairness and drift
+  Class 10: End-to-end ML challenge
+
+BLOCK 4: Generative AI Applications, RAG & Agents
+  Class 1: Tokens, embeddings and transformer intuition
+  Class 2: Prompt patterns and structured outputs
+  Class 3: Few-shot examples and rubrics
+  Class 4: Embedding retrieval and ranking
+  Class 5: Build a local RAG pipeline
+  Class 6: Prompt injection, privacy and guardrails
+  Class 7: Tool use and function calling
+  Class 8: Agentic workflows, state and approval
+  Class 9: GenAI evaluation and observability
+  Class 10: GenAI application design challenge
+
+BLOCK 5: Intermediate Innovation Studio
+  Class 1: Problem discovery and evidence
+  Class 2: System design, data and risk review
+  Class 3: Build a reproducible baseline
+  Class 4: Evaluate, improve and rehearse
+  Class 5: Intermediate Innovation Showcase

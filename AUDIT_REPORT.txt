@@ -1,0 +1,48 @@
+GENAI VIDYA INTERMEDIATE — FINAL AUDIT REPORT
+
+COURSE STRUCTURE
+- 45 classes of 60 minutes.
+- Blocks 1–4 contain 10 classes each; Block 5 contains 5 classes.
+- 45 day folders, 45 day plans and 45 day PowerPoints.
+- 5 consolidated block master decks.
+- 600 total slides and 600 speaker-note pages.
+
+DAY-WISE PROGRAM ORGANISATION
+- 39 code-teaching days.
+- 39 day-local program occurrences representing 38 distinct programs.
+- Every program is stored only inside a day on which it is taught.
+- Every code day contains PROGRAM_GUIDE.txt.
+- Data, JSON, templates and requirements remain beside the programs that use them.
+- 24 dependency-based days contain day-local ENVIRONMENT_SETUP.txt.
+- No separate Python_Programs folder exists.
+
+PROGRAM VALIDATION
+- 39 day-local program occurrences compiled successfully.
+- 39 day-local program occurrences executed successfully from temporary copies
+  of their own day folders.
+- Every program contains an instructor teaching header and a module docstring.
+- Every file declared by DAY_PLAN.txt exists in that same day folder.
+
+PRESENTATION VALIDATION
+- 45 day decks validated at 8 slides each.
+- Master decks validated at 53, 53, 53, 53 and 28 slides.
+- Full-size slide PNG renders checked: 600.
+- Slide layout records checked: 600.
+- Out-of-bounds elements: 0.
+- Text-to-text overlaps: 0.
+- Wrapped one-line slide titles: 0.
+- Representative decks from all five blocks received full-size visual review.
+- Representative day decks from all five blocks passed the PowerPoint overflow test.
+
+CONTENT AND PROVENANCE
+- Curriculum, programs and datasets are original teaching materials.
+- All datasets are synthetic.
+- No paid API key, external AI service or externally sourced visual asset is required.
+- No zero-byte course files are present.
+- Final ZIP CRC validation passed.
+- ZIP contains no directory-only entries or inspection sidecars.
+- Empty folders after extraction: 0.
+- Final ZIP file entries: 241.
+- Final ZIP PowerPoints: 50.
+- Final ZIP Python program occurrences: 39.
+- Final ZIP day-level program guides: 39.

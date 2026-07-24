@@ -1,0 +1,18 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 1, DAY 10
+TOPIC: Data reasoning design challenge
+DURATION: 60 minutes
+
+0–5 min    Hook: Which conclusion would your evidence still not justify?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: A defensible analysis connects the question, population, variables, uncertainty, method and limitations.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: Which conclusion would your evidence still not justify?
+
+FILES FOR THIS DAY
+- No separate Python file; use the slide activity.
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

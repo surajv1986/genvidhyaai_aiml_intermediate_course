@@ -1,0 +1,19 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 2, DAY 04
+TOPIC: Dataclasses and object modelling
+DURATION: 60 minutes
+
+0–5 min    Hook: When is a dictionary sufficient, and when does a dataclass help?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: Dataclasses model structured records while reducing repetitive class code.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: When is a dictionary sufficient, and when does a dataclass help?
+
+FILES FOR THIS DAY
+- dataclass_model.py
+- PROGRAM_GUIDE.txt
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

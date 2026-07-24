@@ -1,0 +1,23 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 5, DAY 04
+TOPIC: Evaluate, improve and rehearse
+DURATION: 60 minutes
+
+0–5 min    Hook: What changed in the evidence after your improvement?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: Improvements should target observed failures and be verified with the same evaluation set.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: What changed in the evidence after your improvement?
+
+FILES FOR THIS DAY
+- innovation_baseline.py
+- knowledge_chunks.csv
+- eval_cases.json
+- requirements.txt
+- ENVIRONMENT_SETUP.txt
+- PROGRAM_GUIDE.txt
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

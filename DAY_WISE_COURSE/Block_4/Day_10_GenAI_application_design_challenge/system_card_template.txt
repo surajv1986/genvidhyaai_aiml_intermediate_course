@@ -1,0 +1,18 @@
+GENAI VIDYA INTERMEDIATE — GENAI SYSTEM CARD
+
+1. Intended users:
+2. Supported questions or tasks:
+3. Explicitly unsupported tasks:
+4. Approved knowledge sources:
+5. Retrieval method and threshold:
+6. Output structure:
+7. Citation behaviour:
+8. Refusal behaviour:
+9. Permitted tools:
+10. Actions requiring human approval:
+11. Privacy and data-retention limits:
+12. Prompt-injection safeguards:
+13. Evaluation cases and pass criteria:
+14. Known limitations:
+15. Monitoring and incident response:
+16. Next experiment:

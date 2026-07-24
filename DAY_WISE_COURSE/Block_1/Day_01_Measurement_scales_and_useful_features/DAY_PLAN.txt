@@ -1,0 +1,18 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 1, DAY 01
+TOPIC: Measurement scales and useful features
+DURATION: 60 minutes
+
+0–5 min    Hook: Why is a precisely recorded feature not automatically a useful feature?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: A model can only use what the dataset represents, so each feature needs a clear meaning, unit and scale.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: Why is a precisely recorded feature not automatically a useful feature?
+
+FILES FOR THIS DAY
+- No separate Python file; use the slide activity.
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

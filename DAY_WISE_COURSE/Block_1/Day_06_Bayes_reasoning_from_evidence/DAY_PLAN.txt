@@ -1,0 +1,19 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 1, DAY 06
+TOPIC: Bayes reasoning from evidence
+DURATION: 60 minutes
+
+0–5 min    Hook: Why must the base rate be considered before interpreting a positive test?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: Bayes reasoning updates an initial belief using how strongly new evidence supports competing explanations.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: Why must the base rate be considered before interpreting a positive test?
+
+FILES FOR THIS DAY
+- bayes_update_counts.py
+- PROGRAM_GUIDE.txt
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

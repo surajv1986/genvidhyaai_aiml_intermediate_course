@@ -1,0 +1,19 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 1, DAY 05
+TOPIC: Probability rules and simulation
+DURATION: 60 minutes
+
+0–5 min    Hook: When would multiplying two probabilities give the wrong answer?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: Probability rules combine events, while simulation checks intuition through repeated random trials.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: When would multiplying two probabilities give the wrong answer?
+
+FILES FOR THIS DAY
+- probability_simulation.py
+- PROGRAM_GUIDE.txt
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

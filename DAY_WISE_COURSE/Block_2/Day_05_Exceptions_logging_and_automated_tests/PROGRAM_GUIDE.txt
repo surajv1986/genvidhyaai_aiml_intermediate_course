@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 2, DAY 05 — PROGRAM GUIDE
+TOPIC: Exceptions, logging and automated tests
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- This day's program uses only the Python standard library.
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: reliability_tests.py
+RUN: python reliability_tests.py
+Purpose: Combine exceptions, logging and automated unit tests
+Explain: ValueError, logging, unittest, boundary test
+Modification task: Add tests for 0 percent and 100 percent.
+Watch for: Logs should explain behaviour without storing sensitive learner data.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

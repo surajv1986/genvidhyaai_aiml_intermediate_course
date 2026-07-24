@@ -1,0 +1,21 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 1, DAY 03
+TOPIC: Distributions and histograms
+DURATION: 60 minutes
+
+0–5 min    Hook: How can two histograms of the same data look different?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: A distribution shows how often values occur and reveals shape, centre, spread and unusual observations.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: How can two histograms of the same data look different?
+
+FILES FOR THIS DAY
+- histogram_distribution.py
+- requirements.txt
+- ENVIRONMENT_SETUP.txt
+- PROGRAM_GUIDE.txt
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

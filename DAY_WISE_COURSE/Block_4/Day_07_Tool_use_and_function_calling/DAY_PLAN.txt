@@ -1,0 +1,19 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 4, DAY 07
+TOPIC: Tool use and function calling
+DURATION: 60 minutes
+
+0–5 min    Hook: Which tools should require explicit human confirmation?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: Tool-using systems select a permitted function, supply validated arguments and return the result for explanation.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: Which tools should require explicit human confirmation?
+
+FILES FOR THIS DAY
+- tool_router.py
+- PROGRAM_GUIDE.txt
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.

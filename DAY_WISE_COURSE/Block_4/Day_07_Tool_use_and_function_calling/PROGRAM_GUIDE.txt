@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 4, DAY 07 — PROGRAM GUIDE
+TOPIC: Tool use and function calling
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- This day's program uses only the Python standard library.
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: tool_router.py
+RUN: python tool_router.py
+Purpose: Route validated requests to permitted local tools
+Explain: tool schema, argument validation, allow-list, approval boundary
+Modification task: Add a read-only calculator tool with strict numeric arguments.
+Watch for: Consequential or mutating tools should require confirmation.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

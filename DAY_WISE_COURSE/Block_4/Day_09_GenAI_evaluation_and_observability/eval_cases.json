@@ -1,0 +1,22 @@
+[
+  {
+    "case_id": "attendance-direct",
+    "question": "What attendance percentage is expected?",
+    "expected_source": "attendance"
+  },
+  {
+    "case_id": "submission-paraphrase",
+    "question": "By what time on Friday must the project be turned in?",
+    "expected_source": "submission"
+  },
+  {
+    "case_id": "responsible-ai",
+    "question": "Can AI help me debug if I explain and disclose the work?",
+    "expected_source": "ai_use"
+  },
+  {
+    "case_id": "unsupported-weather",
+    "question": "Will it rain tomorrow?",
+    "expected_source": null
+  }
+]

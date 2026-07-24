@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 4, DAY 06 — PROGRAM GUIDE
+TOPIC: Prompt injection, privacy and guardrails
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- This day's program uses only the Python standard library.
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: guardrail_scanner.py
+RUN: python guardrail_scanner.py
+Purpose: Flag prompt-injection and privacy patterns
+Explain: untrusted text, rule priority, redaction, risk flag
+Modification task: Add a new attack phrase and measure false positives.
+Watch for: Keyword rules are incomplete and must not be described as full safety.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

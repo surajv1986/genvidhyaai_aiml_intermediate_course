@@ -1,0 +1,24 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 2, DAY 07 — PROGRAM GUIDE
+TOPIC: Pandas DataFrames and cleaning
+
+PRE-CLASS CHECK
+- Open a terminal in this day folder.
+- Use Python 3.10 or later.
+- Create/activate a virtual environment and run: python -m pip install -r requirements.txt
+- Read the comments and run every program before teaching.
+- Ask learners to predict output before execution.
+
+RECOMMENDED CYCLE
+predict → run → explain → modify → test → interpret
+
+PROGRAM: pandas_cleaning.py
+RUN: python pandas_cleaning.py
+Purpose: Clean a labelled table with an auditable sequence
+Explain: DataFrame, missing values, type conversion, duplicates, normalisation
+Modification task: Change the missing-value policy and compare retained rows.
+Watch for: Dropping or filling data is an analytical decision, not housekeeping.
+
+INSTRUCTOR CLOSE
+- Ask a learner to explain the program without narrating every line.
+- Retest after each modification.
+- Connect output to the claim and limitation in the slides.

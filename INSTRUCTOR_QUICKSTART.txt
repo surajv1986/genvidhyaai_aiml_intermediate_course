@@ -1,0 +1,43 @@
+GENAI VIDYA INTERMEDIATE — INSTRUCTOR QUICK START
+
+AUDIENCE AND PREREQUISITES
+Learners aged approximately 12–18 who completed the GenAI Vidya Basic course
+or can already write small Python programs, interpret simple datasets, explain
+classification/regression/clustering and use structured prompts responsibly.
+
+PACKAGE ORGANISATION
+- Open DAY_WISE_COURSE, then select the required Block and Day folder.
+- Each day folder contains its PowerPoint and DAY_PLAN.txt.
+- Code days contain the program, required local data/dependencies and
+  PROGRAM_GUIDE.txt in that same folder.
+- Programs are not duplicated in a separate central folder.
+- Block_1 to Block_5 contain consolidated master decks for instructor reference.
+
+RECOMMENDED 60-MINUTE CLASS FLOW
+1. Hook and prior-knowledge diagnostic — 5 minutes
+2. Learning objective and assumptions — 5 minutes
+3. Plain-language explanation — 12 minutes
+4. Worked example with prediction — 13 minutes
+5. Guided implementation and failure test — 17 minutes
+6. Evidence discussion — 6 minutes
+7. Exit check — 2 minutes
+
+BEFORE EACH CLASS
+- Read DAY_PLAN.txt and the deck's speaker notes.
+- If code is present, read PROGRAM_GUIDE.txt and run it from the day folder.
+- If requirements.txt is present, use a local virtual environment.
+- Check that saved output files can be created in the day folder.
+- Prepare one extension and one support option.
+
+TEACHING PRINCIPLES
+- Require learners to connect every output to evidence and assumptions.
+- Ask for prediction before execution and explanation after execution.
+- Treat errors and failed test cases as learning evidence.
+- Keep raw data unchanged; make cleaning choices explicit.
+- Separate model output from human decisions and authority.
+- Require grounding, refusal and approval boundaries in GenAI applications.
+
+ASSESSMENT
+Use the exit check after each class, the block checkpoint artefact and the
+Intermediate Innovation Showcase rubric: user need, reproducibility, technical
+evidence, evaluation, responsible design, limitations and next experiment.

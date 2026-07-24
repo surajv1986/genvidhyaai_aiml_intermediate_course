@@ -1,0 +1,21 @@
+GENAI VIDYA INTERMEDIATE — BLOCK 3, DAY 07
+TOPIC: K-means clustering
+DURATION: 60 minutes
+
+0–5 min    Hook: Why is a cluster not automatically a real-world category?
+5–10 min   Share objectives and activate prior knowledge.
+10–22 min  Explain: K-means alternates between assigning points and updating centres to minimise within-cluster distance.
+22–35 min  Work through the example and ask learners to predict.
+35–52 min  Complete the mini-lab; test at least one boundary or failure case.
+52–58 min  Compare evidence, errors, limitations and improvements.
+58–60 min  Exit check: Why is a cluster not automatically a real-world category?
+
+FILES FOR THIS DAY
+- kmeans_clustering.py
+- requirements.txt
+- ENVIRONMENT_SETUP.txt
+- PROGRAM_GUIDE.txt
+
+SUCCESS EVIDENCE
+The learner explains the method, reproduces the result, tests a failure case
+and states one evidence-linked limitation or responsible-use concern.
